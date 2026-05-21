@@ -104,34 +104,34 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01 | Phase 1 | Pending |
-| AUTH-02 | TBD | Pending |
-| AUTH-03 | TBD | Pending |
-| PERS-01 | TBD | Pending |
-| PERS-02 | TBD | Pending |
-| PERS-03 | TBD | Pending |
-| PERS-04 | TBD | Pending |
-| MEET-01 | TBD | Pending |
-| MEET-02 | TBD | Pending |
-| AUDI-01 | TBD | Pending |
-| AUDI-02 | TBD | Pending |
-| AUDI-03 | TBD | Pending |
-| AUDI-04 | TBD | Pending |
-| MEM-01 | TBD | Pending |
-| MEM-02 | TBD | Pending |
-| CARD-01 | TBD | Pending |
-| CARD-02 | TBD | Pending |
-| CARD-03 | TBD | Pending |
-| OPER-01 | TBD | Pending |
-| OPER-02 | TBD | Pending |
-| PRIV-01 | TBD | Pending |
-| PRIV-02 | TBD | Pending |
+| AUTH-01 | Phase 2 | Pending |
+| AUTH-02 | Phase 2 | Pending |
+| AUTH-03 | Phase 2 | Pending |
+| PERS-01 | Phase 2 | Pending |
+| PERS-02 | Phase 2 | Pending |
+| PERS-03 | Phase 7 | Pending |
+| PERS-04 | Phase 7 | Pending |
+| MEET-01 | Phase 4 | Pending |
+| MEET-02 | Phase 4 | Pending |
+| AUDI-01 | Phase 3 | Pending |
+| AUDI-02 | Phase 3 | Pending |
+| AUDI-03 | Phase 3 | Pending |
+| AUDI-04 | Phase 3 | Pending |
+| MEM-01 | Phase 4 | Pending |
+| MEM-02 | Phase 4 | Pending |
+| CARD-01 | Phase 5 | Pending |
+| CARD-02 | Phase 5 | Pending |
+| CARD-03 | Phase 5 | Pending |
+| OPER-01 | Phase 6 | Pending |
+| OPER-02 | Phase 6 | Pending |
+| PRIV-01 | Phase 7 | Pending |
+| PRIV-02 | Phase 7 | Pending |
 
 **Coverage:**
 - v1 requirements: 22 total
-- Mapped to phases: TBD (roadmapper will complete)
-- Unmapped: 22 ⚠️ (pending roadmap)
+- Mapped to phases: 22 / 22
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-05-21*
-*Last updated: 2026-05-21 after initial definition*
+*Last updated: 2026-05-21 — traceability complete after roadmap creation*
